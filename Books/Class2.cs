@@ -13,7 +13,7 @@ public class Book
     }
     public void DisplayInfo()
     {
-        int old = 2026 - Year;
+        int old = DateTime.Now.Year - Year;
         if (old < 20)
         {
             Console.WriteLine($"«{Title}» — {Author}, {Year}");
